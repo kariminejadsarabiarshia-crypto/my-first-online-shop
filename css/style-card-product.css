@@ -1,0 +1,140 @@
+/* AI - فضای پایین صفحه برای نوار ثابت سبد خرید */
+body{
+    padding-bottom: 85px;
+    text-shadow: 4px 4px 10px #A78B71;
+    /* background: fixed; */
+    font-style: italic;
+    background-color: #FBEBDA90;
+}
+header img{
+    width: max-content;
+    height: max-content;
+    width: 100%;
+}
+header button:active{
+    transition: 1.1s;
+    box-shadow: none;
+}
+header button:hover{
+    box-shadow: none;
+    transition: 1.1s;
+}
+header button{
+    font-size: 20px;
+    height: 40px;
+    background: fixed;
+    border-radius: 360cm;
+    box-shadow: 4px 4px 20px brown;
+    position: absolute;
+    bottom: auto;
+    right: 15px;
+    top: 15px;
+    color: orangered;
+}
+header{
+    display: flex;
+    position: relative;
+
+}
+.like{
+    position: absolute;
+    top: 15px;
+    bottom: auto;
+    left: 15px;
+    right: auto;
+    background: fixed;
+    color: orangered;
+}
+.like:focus{
+    background-color: red;
+}
+.watch-product{
+    background: fixed;
+    background-repeat: no-repeat;
+    background-position: 100%;
+    background-color: #F6EBCE99;
+}
+.product-card{
+    display: flex;
+    justify-content: space-between;
+}
+.product-card2{
+    display: flex;
+    justify-content: space-between;
+}
+.paragraf{
+    font-size: 10px;
+}
+.products{
+    display: flex;
+    justify-content: space-around;
+    width: 99%;
+    flex-wrap: wrap;
+    gap: 22px 22px;
+    margin: 40px auto;
+}
+.product-card3:active{
+    color: orange;
+    /* text-decoration: solid; */
+    text-shadow: inset 4px 4px 20px aqua;
+}
+.product-card3:hover{
+    border-radius: 10px ;
+    box-shadow: none;
+    transition: 1.1s;
+}
+.product-card3{
+    /* max-width: max-content; */
+    height: 80px;
+    width: 80px;
+    border: 2px solid #E5BF89;
+    padding: 10px;
+    box-shadow: 4px 4px 20px #F4AE52;
+    border-radius: 7px;
+    background-color: #A78B7140;
+    text-align: center;
+    font-size: 17px;
+}
+/* AI - ثابت نگه داشتن نوار سبد خرید در پایین صفحه */
+footer{
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    gap: 8px;
+    background-color: #ffd8ad90;
+}
+/* AI - تنظیم دکمه افزودن به سبد خرید */
+.buy{
+    background-color: #2A1A0E40;
+    border-radius: 10px;
+    width: auto;
+    flex: 1;
+    height: 55px;
+    font-size: 18px;
+    border: none;
+}
+/* AI - قرار گرفتن کنترل تعداد کنار دکمه خرید */
+.product-card4{
+    background-color: #F4AE52;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 0 0 32%;
+    height: 55px;
+    gap: 4px;
+    border-radius: 10px;
+}
+/* AI - مرتب‌سازی دکمه‌های مثبت و منفی */
+.product-card4 h4{
+    background-color: #E5BF89;
+    font-size: large;
+    margin: 0;
+    padding: 8px;
+}

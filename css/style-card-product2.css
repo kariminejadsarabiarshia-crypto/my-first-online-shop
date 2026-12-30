@@ -1,0 +1,115 @@
+body{
+    background-color: #f7f3d090;
+    text-shadow: 4px 4px 20px rgb(255, 203, 140);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.menu{
+    position: relative;
+    width: max-content;
+}
+.menu summary{
+    cursor: pointer;
+    list-style: none;
+    font-size: 30px;
+    box-shadow: 0 0 12px #f8cd7173;
+    border: 1px solid #fdcc45;
+    border-radius: 7px;
+    /* width: 180px; */
+    /* background-color: #32e6df70; */
+}
+.menu summary::-webkit-details-marker{
+    display: none;
+}
+.menu-con{
+    position: absolute;
+    right: 0;
+    top: 120%;
+    width: 150px;
+    background: white;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+.menu-con a{
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    border: 1px solid #f393168f;
+}
+.sell-box{
+    background: linear-gradient( to right, #fff1dc , #f8d8c8 , #efb9a880 , #dfa08f70 , #c9827898);
+    /* background: linear-gradient( #9132df , #b872f1 , #d6a8fc , #32e6df , #2079ee); */
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    border-radius: 15px;
+}
+img{
+    width: 258px;
+    height: 258px;
+    left: 0%;
+    background: fixed;
+    border-radius: 5px;
+    margin-left: 0;
+    object-fit: cover;
+    
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+}
+.product1{
+    text-align: center;
+    color: brown;
+}
+.product3{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+.product3 h4{
+    text-decoration: line-through;
+}
+.product4{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #3dfabb71;
+    border-radius: 8px;
+    height: 50px;
+    color: #006912;
+    top: auto;
+}
+footer{
+    background-color: #f7f3d0;
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+    position: relative;
+}
+footer button{
+    font-size: larger;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    border: none;
+}
+footer button:focus{
+    text-shadow: 4px 4px 20px lightcoral;
+    color: orange;
+    transition: 0.7;
+}
+.end p{
+    text-align: center;
+    background-color: #f7f3d0;
+}
+.percentage{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}

@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    background-color: #3b7597;
+}
+header{
+    position: fixed;
+    justify-content: space-around;
+}
+
+.top-menu{
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+.top-menu ul{
+    list-style: none;
+    margin: 1px 1px auto;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.top-menu a{
+    color: #cdfcf6;
+    font-size: 18px;
+    text-shadow: 4px 10px 5px #0b1014;
+
+}
+.top-menu img{
+    width: 35px;
+    height: 35px;
+}
+.top-menu a:hover{
+    color: #172a38;
+    text-shadow: none;
+    transition: 0.5s;
+}
+.top-menu input{
+    border: none;
+    border-radius: 7px;
+    box-shadow: 4px 4px 20px #213c51;
+    background-color: #3b7597;
+}
+.kilik{
+    border: none;
+    border-radius: 7px;
+    box-shadow: 4px 4px 20px #213c51;
+    background-color: #3b7597;
+
+}
+.kilik :hover{
+    box-shadow: 4px 4px 20px #497ea7;
+    transition: 1.1s;
+
+}
+.top-menu input::placeholder{
+    color: #172a38;
+}
+.top-menu input:hover{
+    box-shadow: 4px 4px 20px #497ea7;
+    transition: 1.1s;
+}
+.menu-1 h2{
+    color: #98a8f8;
+    text-align: center;
+    padding: 1px;
+    margin: 30px;
+}
+.menu-1 p,h3,h4,a{
+    color: #bccef8;
+
+}
+.box-1{
+    border: 2px solid #cdfcf6;
+    max-width: 200px;
+    border-radius: 7px;
+    box-shadow: 4px 4px 20px #cdfcf6;
+}
+.box-1:hover{
+    box-shadow: none;
+    transition: 1.1s;
+    border-radius: 15px;
+}

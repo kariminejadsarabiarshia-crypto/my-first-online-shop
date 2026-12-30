@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+    background-color: #0b132b;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.watch{
+    border: 10px double #1c2541;
+    max-width: 400px;
+    padding: 15px;
+    margin: 139px auto;
+    border-radius: 10px;
+    box-shadow: 4px 4px 20pc #3a506b;
+}
+.watch h3{
+    color: #a9c4d8;
+    text-shadow: 4px 4px 200px #3a506b;
+}
+.watch h2{
+    color: #a9c4d8;
+    text-shadow: 4px 4px 200px #3a506b;
+}
+.watch input{
+    background-color: #5bc0be;
+    box-shadow: 4px 8px 20px #3a506b;
+    border-radius: 6px;
+    color: black;
+    font-size: medium;
+    border: none;
+}
+.buttem{
+    width: 350px;
+    height: auto;
+    box-sizing: initial;
+    border-radius: 7px;
+    background-color: #5bc0be5b;
+}
+.prodact button{
+    background-color: #5bc0be5b;
+    border-radius: 6px;
+    color: #5bc0be;
+    text-shadow: 4px 4px 20px #5bc0be;
+}
+.watch input:hover{
+    border-radius: 15px;
+    transition: 1.1s;
+}
+.prodact .buttem:hover{
+    border-radius: 15px;
+    transition: 1.1s;
+}
+.prodact button:hover{
+    border-radius: 15px;
+    transition: 1.1s;
+}

@@ -1,0 +1,157 @@
+body{
+    background-image: url("../picture/file_00000000e6cc81f4bfb68e10b0e89c5d.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: #354438;
+    text-shadow: 4px 4px 20px wheat;
+}
+body input{
+    border-radius: 10px;
+    border: none;
+    box-shadow: 4px 4px 20px #306d20;
+    background-color: #ffffff80;
+    font-size: medium;
+    text-align: center;
+}
+body input::placeholder{
+    text-align: center;
+    color: #35443890;
+}
+body input:hover{
+    box-shadow: 4px 4px 20px #f59301;
+    transition: 1.1s;
+}
+body input:focus{
+    background-color: #306d2080;
+}
+.watch-prodact{
+    background: linear-gradient( #fffbac99 , #f5930199 , #306d2080);
+    border: none;
+    margin: 139px auto;
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 30px;
+}
+.card1{
+    display: flex;
+    justify-content: space-between;
+}
+.card1 h2{
+    color: #354438;
+}
+.card1 h4{
+    color: #4ea736;
+    /* border: 1px solid; */
+    border-radius: 7px;
+    background-color: lightgreen;
+
+}
+.prodact1{
+    background-color: #fffbac80;
+    padding: 20px;
+    border-radius: 25px;
+}
+.card2{
+    border-bottom: 1px solid #f59301;
+    padding-bottom: 25px;
+}
+.card3{
+    font-size: 16px;
+
+}
+.card3 input{
+    width: 550px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 30px;
+}
+.card3 input::placeholder{
+    font-size: 35px;
+}
+.card4{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+.card4 input{
+    width: 255px;
+    height: 35px;
+}
+.buty{
+    display: block;
+    font-size: large;
+    width: 550px;
+    height: 60px;
+    align-items: center;
+    margin: 20px auto;
+    background-color: #faab7899;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 4px 4px 20px #354438;
+
+}
+.buty:focus{
+    background-color: #faab78;
+}
+.buty:hover{
+    border-radius: 45px;
+    box-shadow: inset 4px 4px 10px blue;
+    transition: 1.1s;
+
+}
+.card6{
+    display: flex;
+    gap: 30px;
+    margin: 50px auto;
+}
+.card6 input{
+    width: 50px;
+    justify-content: space-around;
+}
+.card7{
+    display: flex;
+    gap: 15px;
+}
+.card7 input{
+    width: 150px;
+    height: 50px;
+}
+button{
+    border: none;
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+
+}
+.card8 input{
+    width: 150px;
+    height: 40px;
+}
+.card10{
+    display: flex;
+    font-size: small;
+    gap: 10px   ;
+}
+.card10 input{
+    box-shadow: none;
+
+}
+.card10 input:active{
+    border-color: red;
+}
+.card9 input{
+    width: 255px;
+    height: 35px;
+}
+h2{
+    text-align: center;
+}
+.card11{
+    border-bottom: 2px solid #f59301;
+    padding-bottom: 25px;
+}
+.card11 h5{
+    text-shadow:4px 4px 20px #306d20;
+}
